@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "457321100934",
+    "project_id": "dat-tour-du-lich",
+    "storage_bucket": "dat-tour-du-lich.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:457321100934:android:10e92e6688f8bb56d48307",
+        "android_client_info": {
+          "package_name": "com.example.dat_tour_du_lich"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJYjgVrOForPBjG-06sI3rd0_qI_6Sj38"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
